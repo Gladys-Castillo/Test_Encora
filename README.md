@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Karate + ServeRest: Suite de Pruebas de Usuarios
 
 Este proyecto automatiza los endpoints **/usuarios** de [ServeRest](https://serverest.dev/) usando **Karate DSL**.
@@ -53,3 +54,7 @@ mvn test -Dtest=UsuariosRunner
 ## 📌 Notas
 - La API pública puede variar mensajes exactos; por eso algunos asserts permiten alternativas con `||`.
 - Ajusta `baseUrl` en `karate-config.js` si usas un mirror/local.
+=======
+# Test_Encora
+Reto de Automatización QA - BackEnd
+>>>>>>> 94301d5b5f239a2c7bf51ae293b1210461ed2c29
