@@ -1,0 +1,47 @@
+{
+  "type": "object",
+  "required": [
+    "quantidade",
+    "usuarios"
+  ],
+  "properties": {
+    "quantidade": {
+      "type": "number"
+    },
+    "usuarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nome",
+          "email",
+          "_id"
+        ],
+        "properties": {
+          "nome": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "_id": {
+            "type": "string"
+          },
+          "password": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "administrador": {
+            "type": [
+              "string",
+              "boolean",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

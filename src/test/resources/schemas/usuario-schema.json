@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": [
+    "_id"
+  ],
+  "properties": {
+    "_id": {
+      "type": "string"
+    },
+    "nome": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "password": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "administrador": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    }
+  }
+}
